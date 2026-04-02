@@ -1,0 +1,192 @@
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-grid {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+}
+
+.dashboard-stat {
+  font-size: 36px;
+  font-weight: 900;
+  color: #11212d;
+  margin: 6px 0 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+  .traiteurs-grid,
+  .menu-list-grid,
+  .quote-list-grid,
+  .dashboard-grid,
+  .cards-3 {
+    grid-template-columns: repeat(2, minmax(280px, 1fr));
+  }
+
+  .hero-title {
+    font-size: 56px;
+  }
+
+  .section-head h2 {
+    font-size: 44px;
+  }
+
+  .search-card-advanced {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    padding: 18px 20px;
+    height: auto;
+    gap: 18px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .topbar-nav,
+  .app-navbar {
+    gap: 12px;
+  }
+
+  .app-navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-subtitle {
+    font-size: 17px;
+  }
+
+  .categories-row {
+    grid-template-columns: repeat(3, minmax(120px, 1fr));
+  }
+
+  .traiteurs-grid,
+  .menu-list-grid,
+  .quote-list-grid,
+  .dashboard-grid,
+  .cards-2,
+  .cards-3,
+  .form-grid.two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .section-head h2 {
+    font-size: 36px;
+  }
+
+  .search-card-advanced {
+    grid-template-columns: 1fr;
+  }
+
+  .advanced-btn {
+    min-height: 56px;
+  }
+}
+
+@media (max-width: 560px) {
+  .brand-number,
+  .brand-name {
+    font-size: 18px;
+  }
+
+  .hero-home {
+    padding-top: 48px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-badge {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
+  .categories-row {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+
+  .category-illustration {
+    width: 78px;
+    height: 78px;
+    font-size: 34px;
+  }
+
+  .section-head h2,
+  .page-hero h1 {
+    font-size: 30px;
+  }
+
+  .auth-card {
+    padding: 24px;
+  }
+
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* =========================
+   NOTIFICATIONS DASHBOARD
+========================= */
+
+.notif-toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #ff4d6d;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: slideIn 0.4s ease;
+  z-index: 999;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.notif-wrapper {
+  position: relative;
+}
+
+.notif-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  width: 12px;
+  height: 12px;
+  background: red;
+  border-radius: 50%;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+  100% { transform: scale(1); opacity: 1; }
+ }
+ 
+}
